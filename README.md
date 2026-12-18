@@ -4,7 +4,11 @@ An enterprise-grade, multi-role procurement workflow platform designed for engin
 
 ---
 
+<<<<<<< HEAD
 ## Architectural Overview
+=======
+## 🏛️ Architectural Overview
+>>>>>>> origin/main
 
 The system replaces fragmented spreadsheets and siloed purchasing tools with an ACID-compliant, transactional lifecycle that guarantees strict data integrity, zero order splitting, race-condition-free stock reservations, and automated three-way financial reconciliation.
 
@@ -28,7 +32,11 @@ The system replaces fragmented spreadsheets and siloed purchasing tools with an 
 
 ---
 
+<<<<<<< HEAD
 ## Demo Login Credentials
+=======
+## 🔑 Demo Login Credentials
+>>>>>>> origin/main
 
 All accounts are pre-seeded with the uniform password: `pass123`
 
@@ -50,7 +58,11 @@ The public landing page shows five login choices. The existing Warehouse role re
 
 ---
 
+<<<<<<< HEAD
 ## Technology Stack
+=======
+## 🛠️ Technology Stack
+>>>>>>> origin/main
 
 - **Frontend:** React.js 18, Vite, Tailwind CSS, React Router DOM v6, Axios, Lucide React, Recharts
 - **Backend:** Node.js, Express.js (ES Modules), JWT Authentication, bcryptjs, Morgan, CORS
@@ -59,7 +71,11 @@ The public landing page shows five login choices. The existing Warehouse role re
 
 ---
 
+<<<<<<< HEAD
 ## Quick Start Guide (Local Setup)
+=======
+## 🚀 Quick Start Guide (Local Setup)
+>>>>>>> origin/main
 
 ### 1. Prerequisites
 - **Node.js** v18+ and **npm** installed.
@@ -141,7 +157,11 @@ To open the app from another device on the same trusted network, find this compu
 
 ---
 
+<<<<<<< HEAD
 ## Verification & Test Scenarios
+=======
+## 🧪 Verification & Test Scenarios
+>>>>>>> origin/main
 
 ### Test 1: Customer to Shopkeeper
 1. Log in at `/login/customer` as `customer@procurement.com` (`pass123`).
@@ -183,7 +203,11 @@ To open the app from another device on the same trusted network, find this compu
 
 ---
 
+<<<<<<< HEAD
 ## PostgreSQL Database Schema
+=======
+## 🗄️ PostgreSQL Database Schema
+>>>>>>> origin/main
 
 Normalized relational architecture with 16 primary tables:
 1. `users` — Authentication credentials, roles (`Customer`, `Shopkeeper`, `Vendor`, `Warehouse`, `Finance`, `Admin`).
@@ -209,7 +233,11 @@ Normalized relational architecture with 16 primary tables:
 
 ---
 
+<<<<<<< HEAD
 ## Cloud Deployment Guide
+=======
+## 🌐 Cloud Deployment Guide
+>>>>>>> origin/main
 
 ### Vercel (Frontend)
 1. Push repository to GitHub.

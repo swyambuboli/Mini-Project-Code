@@ -62,8 +62,13 @@ app.use(errorHandler);
 
 app.listen(PORT, '0.0.0.0', () => {
   console.log(`=======================================================`);
+<<<<<<< HEAD
   console.log(`Centralized Procurement Server running on port ${PORT}`);
   console.log(`Health Check: http://localhost:${PORT}/api/health`);
+=======
+  console.log(`🚀 Centralized Procurement Server running on port ${PORT}`);
+  console.log(`🔗 Health Check: http://localhost:${PORT}/api/health`);
+>>>>>>> origin/main
   console.log(`=======================================================`);
 });
 

@@ -43,7 +43,11 @@ async function seedDatabase() {
       );
       userMap[u.email] = res.rows[0].id;
     }
+<<<<<<< HEAD
     console.log('[OK] Users with real Indian names inserted successfully.');
+=======
+    console.log('✅ Users with real Indian names inserted successfully.');
+>>>>>>> origin/main
 
     // 3. Insert Role Profiles
     // Customers
@@ -98,7 +102,11 @@ async function seedDatabase() {
       [userMap['finance@procurement.com']]
     );
 
+<<<<<<< HEAD
     console.log('[OK] Role profiles inserted.');
+=======
+    console.log('✅ Role profiles inserted.');
+>>>>>>> origin/main
 
     // 4. Insert Authentic Indian Groceries Catalog
     const productsData = [
@@ -133,7 +141,11 @@ async function seedDatabase() {
       );
       productMap[p.name] = res.rows[0].id;
     }
+<<<<<<< HEAD
     console.log('[OK] 20 Indian grocery staple products inserted.');
+=======
+    console.log('✅ 20 Indian grocery staple products inserted.');
+>>>>>>> origin/main
 
     // 5. Insert Vendor Wholesale Stock & Pricing
     // Demonstrating ENGINE 2 (Single-vendor Full-Quantity Filter & Lowest Price Sorting):
@@ -214,7 +226,11 @@ async function seedDatabase() {
       sugarId,
       teaId
     ]);
+<<<<<<< HEAD
     console.log('[OK] Vendor wholesale grocery inventory and pricing configured.');
+=======
+    console.log('✅ Vendor wholesale grocery inventory and pricing configured.');
+>>>>>>> origin/main
 
     // Demo retail offers for the grocery comparison storefront.
     const retailOffers = [
@@ -267,7 +283,11 @@ async function seedDatabase() {
         [shopkeeperId, productId, stock, price, expiryInDays]
       );
     }
+<<<<<<< HEAD
     console.log('[OK] Demo shop prices, stock, and expiry dates configured.');
+=======
+    console.log('✅ Demo shop prices, stock, and expiry dates configured.');
+>>>>>>> origin/main
 
     // 6. Seed Sample Initial Purchase Requests
     // Request 1: Approved - Ready for Shopkeeper Vendor Search (20 Bags of Aashirvaad Atta)
@@ -372,10 +392,17 @@ async function seedDatabase() {
     ]);
 
     await client.query('COMMIT');
+<<<<<<< HEAD
     console.log('Seeding successfully finished with authentic Indian users and grocery catalog!');
   } catch (err) {
     await client.query('ROLLBACK');
     console.error('[FAIL] Error during seeding:', err);
+=======
+    console.log('🎉 Seeding successfully finished with authentic Indian users and grocery catalog!');
+  } catch (err) {
+    await client.query('ROLLBACK');
+    console.error('❌ Error during seeding:', err);
+>>>>>>> origin/main
     throw err;
   } finally {
     client.release();

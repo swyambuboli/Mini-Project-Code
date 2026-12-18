@@ -3,7 +3,11 @@ import ConcurrentStockEngine from '../modules/E4-Concurrent-Stock/stockEngine.js
 
 async function runConcurrencyTest() {
   console.log('================================================================');
+<<<<<<< HEAD
   console.log('RUNNING ENGINE 4 CONCURRENCY & RACE CONDITION VERIFICATION');
+=======
+  console.log('🧪 RUNNING ENGINE 4 CONCURRENCY & RACE CONDITION VERIFICATION');
+>>>>>>> origin/main
   console.log('Scenario: Vendor has 10 units. Two users concurrently order 8 units.');
   console.log('Expected: 1 succeeds, 1 rejected, final stock is 2.');
   console.log('================================================================');
@@ -102,10 +106,17 @@ async function runConcurrencyTest() {
     const testPassed = (successes.length === 1 && failures.length === 1 && finalStock === 2);
 
     if (testPassed) {
+<<<<<<< HEAD
       console.log('\n[OK] TEST PASSED: Row-Level Locking (SELECT ... FOR UPDATE) prevented race condition successfully!');
       console.log('[OK] Exactly 1 order succeeded, exactly 1 order was blocked, and remaining stock is accurately 2 bags.');
     } else {
       console.error('\n[FAIL] TEST FAILED: Race condition occurred or counts did not match expected values.');
+=======
+      console.log('\n✅ TEST PASSED: Row-Level Locking (SELECT ... FOR UPDATE) prevented race condition successfully!');
+      console.log('✅ Exactly 1 order succeeded, exactly 1 order was blocked, and remaining stock is accurately 2 bags.');
+    } else {
+      console.error('\n❌ TEST FAILED: Race condition occurred or counts did not match expected values.');
+>>>>>>> origin/main
       process.exit(1);
     }
 

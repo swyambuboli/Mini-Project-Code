@@ -17,10 +17,17 @@ async function runMigration() {
     await client.query('BEGIN');
     await client.query(sql);
     await client.query('COMMIT');
+<<<<<<< HEAD
     console.log('[OK] PostgreSQL Schema migrated successfully!');
   } catch (err) {
     await client.query('ROLLBACK');
     console.error('[FAIL] Migration failed:', err);
+=======
+    console.log('✅ PostgreSQL Schema migrated successfully!');
+  } catch (err) {
+    await client.query('ROLLBACK');
+    console.error('❌ Migration failed:', err);
+>>>>>>> origin/main
     process.exit(1);
   } finally {
     client.release();

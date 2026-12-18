@@ -6,7 +6,11 @@ import ConcurrentStockEngine from '../modules/E4-Concurrent-Stock/stockEngine.js
 
 async function runE2EWorkflowTests() {
   console.log('================================================================');
+<<<<<<< HEAD
   console.log('RUNNING MANDATORY END-TO-END WORKFLOW INTEGRATION TESTS');
+=======
+  console.log('🧪 RUNNING MANDATORY END-TO-END WORKFLOW INTEGRATION TESTS');
+>>>>>>> origin/main
   console.log('================================================================');
 
   const client = await pool.connect();
@@ -57,7 +61,11 @@ async function runE2EWorkflowTests() {
 
     // Print comparison table to console
     evalResult.vendors.forEach(v => {
+<<<<<<< HEAD
       console.log(`   Vendor: ${v.vendor_name.padEnd(25)} | Stock: ${String(v.available_stock).padStart(2)} | Unit: ₹${Number(v.unit_price).toFixed(2)} | Eligible: ${v.is_eligible ? 'YES' : 'NO'} | Rec: ${v.is_recommended ? 'RECOMMENDED' : '-'}`);
+=======
+      console.log(`   Vendor: ${v.vendor_name.padEnd(25)} | Stock: ${String(v.available_stock).padStart(2)} | Unit: ₹${Number(v.unit_price).toFixed(2)} | Eligible: ${v.is_eligible ? 'YES' : 'NO'} | Rec: ${v.is_recommended ? '★ RECOMMENDED' : '-'}`);
+>>>>>>> origin/main
     });
 
     const recommended = evalResult.vendors.find(v => v.is_recommended);
@@ -136,7 +144,11 @@ async function runE2EWorkflowTests() {
       });
     } catch (err) {
       blockedCaught = true;
+<<<<<<< HEAD
       console.log(`[OK] Success: Engine 3 correctly BLOCKED payment on mismatch: "${err.message}"`);
+=======
+      console.log(`✅ Success: Engine 3 correctly BLOCKED payment on mismatch: "${err.message}"`);
+>>>>>>> origin/main
     }
 
     if (!blockedCaught) {
@@ -158,13 +170,21 @@ async function runE2EWorkflowTests() {
     console.log(`Final Purchase Request Status in DB: ${finalReq.rows[0].status}`);
 
     if (finalReq.rows[0].status === 'Completed') {
+<<<<<<< HEAD
       console.log(`\nALL 8 MANDATORY INTEGRATION SCENARIOS PASSED WITH 100% SUCCESS!`);
+=======
+      console.log(`\n🎉 ALL 8 MANDATORY INTEGRATION SCENARIOS PASSED WITH 100% SUCCESS!`);
+>>>>>>> origin/main
     } else {
       throw new Error('Request status did not transition to Completed!');
     }
 
   } catch (err) {
+<<<<<<< HEAD
     console.error('[FAIL] E2E Integration test failed:', err);
+=======
+    console.error('❌ E2E Integration test failed:', err);
+>>>>>>> origin/main
     process.exit(1);
   } finally {
     client.release();
